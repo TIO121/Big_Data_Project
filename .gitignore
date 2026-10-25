@@ -1,0 +1,21 @@
+#Python virtual environment
+.venv/
+
+#python Temporaryy files
+_pycache_/
+*._pyc_
+.ipynb_checkpoints/
+
+#Large Datasets
+data/
+
+#Encryption keys and sensitive files
+*.keys
+*.pem
+.env
+
+#Temporary log files
+*.log
+
+#Jupyter and VS Code local settings
+.vscode/
