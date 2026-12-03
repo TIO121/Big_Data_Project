@@ -4,10 +4,11 @@
 In this local teaching benchmark the AES key is passed as an environment
 variable. Never use this insecure key-distribution method in production.
 """
+import base64
 import json
 import os
 import sys
-from base64 import b64decode
+
 
 
 def run_mapper(lines, key=None):

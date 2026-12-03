@@ -34,7 +34,7 @@ def run_hadoop(src, key, output_base, streaming_jar):
            '-input', str(Path(src).resolve()), '-output', str(output),
            '-mapper', 'python3 mapper.py', '-reducer', 'python3 reducer.py']
     if key:
-        cmd[3:3] = ['-cmdenv', 'BENCH_AES_KEY_B64=' + env['BENCH_AES_KEY_B64']]
+        cmd[11:11] = ['-cmdenv', 'BENCH_AES_KEY_B64=' + env['BENCH_AES_KEY_B64']]
     started = time.perf_counter()
     subprocess.run(cmd, check=True, env=env)
     elapsed = time.perf_counter()-started
