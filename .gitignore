@@ -19,3 +19,10 @@ data/
 
 #Jupyter and VS Code local settings
 .vscode/
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Large datasets
+data/
